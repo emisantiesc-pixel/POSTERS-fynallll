@@ -236,9 +236,9 @@
             if(isGameOver) {
                 let premio = "";
                 if(score <= 600) premio = "NOVATO";
-                else if(score <= 1100) premio = "2x1 CERVEZA";
-                else if(score <= 1800) premio = "2x1 FERNET";
-                else premio = "VASO DE FERNET";
+                else if(score <= 1000) premio = "20 % DESCUENTO EN BARRA";
+                else if(score <= 1700) premio = "50 % DESCUENTO EN BARRA";
+                else premio = "VASO DE VERMOUT";
 
                 premioArea.innerHTML = `<span style="font-size:0.5rem">RANK:</span><br><span id="premio-tag">${premio}</span>`;
                 btn.innerText = "TRY AGAIN";
